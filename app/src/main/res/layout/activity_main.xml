@@ -18,41 +18,71 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
-        <ImageButton
-            android:id="@+id/btn_very_satisfied"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/ic_sentiment_very_satisfied" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+            <ImageButton
+                android:id="@+id/btn_very_satisfied"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:backgroundTint="@color/retro_yellow"
+                android:src="@drawable/ic_sentiment_very_satisfied" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Very Satisfied"/>
+        </LinearLayout>
 
-        <ImageButton
-            android:id="@+id/btn_satisfied"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/ic_sentiment_satisfied" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+            <ImageButton
+                android:id="@+id/btn_satisfied"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:backgroundTint="@color/retro_orange"
+                android:src="@drawable/ic_sentiment_satisfied" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Satisfied"/>
+        </LinearLayout>
 
-        <ImageButton
-            android:id="@+id/btn_neutral"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/ic_sentiment_neutral" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+            <ImageButton
+                android:id="@+id/btn_neutral"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:backgroundTint="@color/retro_cream"
+                android:src="@drawable/ic_sentiment_neutral" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Neutral"/>
+        </LinearLayout>
 
-        <ImageButton
-            android:id="@+id/btn_dissatisfied"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/ic_sentiment_dissatisfied" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+            <ImageButton
+                android:id="@+id/btn_dissatisfied"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:backgroundTint="@color/retro_teal"
+                android:src="@drawable/ic_sentiment_dissatisfied" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dissatisfied"/>
+        </LinearLayout>
 
-        <ImageButton
-            android:id="@+id/btn_very_dissatisfied"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/ic_sentiment_very_dissatisfied" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+            <ImageButton
+                android:id="@+id/btn_very_dissatisfied"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:backgroundTint="@color/retro_purple"
+                android:src="@drawable/ic_sentiment_very_dissatisfied" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Very Dissatisfied"/>
+        </LinearLayout>
 
-        <ImageButton
-            android:id="@+id/btn_neutral2"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/ic_sentiment_neutral" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+            <ImageButton
+                android:id="@+id/btn_neutral2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:backgroundTint="@color/retro_pink"
+                android:src="@drawable/ic_sentiment_neutral" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Neutral Alt"/>
+        </LinearLayout>
 
     </GridLayout>
 

@@ -2,4 +2,12 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Retro/Vaporwave Inspired Palette -->
+    <color name="retro_teal">#00A99D</color>
+    <color name="retro_pink">#FF33A8</color>
+    <color name="retro_purple">#8338EC</color>
+    <color name="retro_orange">#FF9B42</color>
+    <color name="retro_yellow">#FFBE0B</color>
+    <color name="retro_cream">#F7F7F7</color>
 </resources>
