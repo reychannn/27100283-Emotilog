@@ -5,7 +5,32 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:padding="16dp"
     tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/welcome_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Welcome to EmotiLog!"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/prompt_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="How are you feeling right now?"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/welcome_text"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
     <GridLayout
         android:id="@+id/gridLayout"
@@ -13,87 +38,98 @@
         android:layout_height="wrap_content"
         android:columnCount="3"
         android:rowCount="2"
-        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginTop="32dp"
+        app:layout_constraintBottom_toTopOf="@+id/btn_view_history"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        app:layout_constraintTop_toBottomOf="@id/prompt_text">
 
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
             <ImageButton
-                android:id="@+id/btn_very_satisfied"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_margin="8dp"
-                android:backgroundTint="@color/retro_yellow"
-                android:src="@drawable/ic_sentiment_very_satisfied" />
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Very Satisfied"/>
+                android:id="@+id/btn_happy"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:scaleType="fitCenter"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_emotion_happy" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Happy"/>
         </LinearLayout>
 
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
             <ImageButton
-                android:id="@+id/btn_satisfied"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_margin="8dp"
-                android:backgroundTint="@color/retro_orange"
-                android:src="@drawable/ic_sentiment_satisfied" />
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Satisfied"/>
+                android:id="@+id/btn_sad"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:scaleType="fitCenter"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_emotion_sad" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sad"/>
         </LinearLayout>
 
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
             <ImageButton
-                android:id="@+id/btn_neutral"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_margin="8dp"
-                android:backgroundTint="@color/retro_cream"
-                android:src="@drawable/ic_sentiment_neutral" />
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Neutral"/>
+                android:id="@+id/btn_grateful"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:scaleType="fitCenter"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_emotion_grateful" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Grateful"/>
         </LinearLayout>
 
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
             <ImageButton
-                android:id="@+id/btn_dissatisfied"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_margin="8dp"
-                android:backgroundTint="@color/retro_teal"
-                android:src="@drawable/ic_sentiment_dissatisfied" />
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dissatisfied"/>
+                android:id="@+id/btn_angry"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:scaleType="fitCenter"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_emotion_angry" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Angry"/>
         </LinearLayout>
 
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
             <ImageButton
-                android:id="@+id/btn_very_dissatisfied"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_margin="8dp"
-                android:backgroundTint="@color/retro_purple"
-                android:src="@drawable/ic_sentiment_very_dissatisfied" />
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Very Dissatisfied"/>
+                android:id="@+id/btn_excited"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android.scaleType="fitCenter"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_emotion_excited" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Excited"/>
         </LinearLayout>
 
         <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
             <ImageButton
-                android:id="@+id/btn_neutral2"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_margin="8dp"
-                android:backgroundTint="@color/retro_pink"
-                android:src="@drawable/ic_sentiment_neutral" />
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Neutral Alt"/>
+                android:id="@+id/btn_tired"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:scaleType="fitCenter"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_emotion_tired" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tired"/>
         </LinearLayout>
 
     </GridLayout>
 
     <Button
         android:id="@+id/btn_view_history"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
         android:text="View History"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/btn_view_detailed_log"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/gridLayout" />
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btn_view_detailed_log"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="View Detailed Log"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
